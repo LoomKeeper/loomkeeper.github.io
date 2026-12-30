@@ -130,7 +130,11 @@ function CookieConsent() {
         <h2 id='cookie-consent-title'>{content.title}</h2>
         <p>
           {content.body}{' '}
-          <a href='https://app.loomkeeper.com/legal/privacy'>
+          <a
+            href='https://app.loomkeeper.com/legal/privacy'
+            target='_blank'
+            rel='noopener noreferrer'
+          >
             {content.learnMore}
           </a>
           .
